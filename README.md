@@ -1,6 +1,6 @@
 ### Hi, I'm Joe 👋
 
-Recent economics graduate (quantitative analysis, magna cum laude) now in grad school for economics. I build applied statistics and econometrics projects — mostly in R and SAS — to practice methods I'm learning and explore real questions with real data.
+Recent economics graduate (quantitative analysis, statistics minor, magna cum laude) now in grad school for economics. I build applied statistics and econometrics projects to practice methods I'm learning and explore real questions with real data.
 
 #### 🔍 Featured Projects
 
@@ -8,7 +8,7 @@ Recent economics graduate (quantitative analysis, magna cum laude) now in grad s
 Four projects applying PCA, cluster analysis, discriminant analysis, fixed-effects panel regression, and logistic regression to TrackMan pitch-tracking data — from identifying natural pitch-type groupings to testing whether pitchers respond to competitive stakes.
 
 **[FX-Overnight vs. S&P 500](https://github.com/joeberardi04/fx-overnight-sp500)** · **[Crypto Macro Signal](https://github.com/joeberardi04/crypto-macro-signal)**
-Self-directed projects exploring FX/S&P 500 relationships and Bitcoin price behavior — built while teaching myself Python and applying statistical methods from my coursework. These are learning exercises, not trading strategies or investment research.
+Self-directed projects exploring FX/S&P 500 relationships and Bitcoin price behavior.  These are built while teaching myself Python and applying statistical methods from my coursework. These are learning exercises, not trading strategies or investment research. 
 
 #### 🛠️ Tools I Use
 R · SAS · Python (learning) · PCA/clustering/discriminant analysis · fixed-effects panel models · logistic regression
