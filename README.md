@@ -1,8 +1,8 @@
-### Hi, I'm Joe 👋
+### Hi, I'm Joe
 
 Recent economics graduate (quantitative analysis, statistics minor, magna cum laude) now in grad school for economics. I build applied statistics and econometrics projects to practice methods I'm learning and explore real questions with real data.
 
-#### 🔍 Featured Projects
+#### Featured Projects
 
 **[Baseball Analytics Portfolio](https://github.com/joeberardi04/baseball-analytics-portfolio)**
 Four projects applying PCA, cluster analysis, discriminant analysis, fixed-effects panel regression, and logistic regression to TrackMan pitch-tracking data — from identifying natural pitch-type groupings to testing whether pitchers respond to competitive stakes.
@@ -13,5 +13,5 @@ Self-directed projects exploring FX/S&P 500 relationships and Bitcoin price beha
 #### 🛠️ Tools I Use
 R · SAS · Python (learning) · PCA/clustering/discriminant analysis · fixed-effects panel models · logistic regression
 
----
-📫 Feel free to explore the repos above — each has a README with the research question, methodology, and results.
+
+Feel free to explore the repos above — each has a README with the research question, methodology, and results.
