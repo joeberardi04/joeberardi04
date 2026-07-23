@@ -1,6 +1,6 @@
 ### Hi, I'm Joe
 
-Recent economics graduate (quantitative analysis, statistics minor, magna cum laude) now in grad school for economics. I build applied statistics and econometrics projects to practice methods I'm learning and explore real questions with real data.
+Recent economics graduate (quantitative analysis, statistics minor, magna cum laude) now in grad school for economics. I build applied statistics and econometrics projects to practice methods I'm learning and explore real questions with real data. This is where I am storing all of my projects, as well as a place to keep track of my progress while developing new skills in coding, data science, and much more.
 
 #### Featured Projects
 
