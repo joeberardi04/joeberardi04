@@ -11,7 +11,7 @@ Four projects applying PCA, cluster analysis, discriminant analysis, fixed-effec
 Self-directed projects exploring FX/S&P 500 relationships and Bitcoin price behavior.  These are built while teaching myself Python and applying statistical methods from my coursework. These are learning exercises, not trading strategies or investment research. 
 
 #### 🛠️ Tools I Use
-R · SAS · Python (learning) · PCA/clustering/discriminant analysis · fixed-effects panel models · logistic regression
+R · Stata · SAS · Python (learning) · PCA/clustering/discriminant analysis · fixed-effects panel models · logistic regression
 
 
 Feel free to explore the repos above — each has a README with the research question, methodology, and results.
